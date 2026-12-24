@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Graph, geometry shapes and formulas">
+  <rect width="640" height="360" fill="#0E3A3F"/>
+  <g stroke="#1C5A60" stroke-width="1.5">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <!-- graph -->
+  <path d="M80 40v260h250" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M80 290q120-10 160-100t80-130" stroke="#C6F91F" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <circle cx="240" cy="190" r="11" fill="#fff"/>
+  <!-- shapes -->
+  <path d="M390 170l80-120 80 120z" fill="#FF7A8A"/>
+  <circle cx="560" cy="250" r="48" fill="#8B6CFF"/>
+  <rect x="380" y="220" width="84" height="84" rx="8" fill="#FFD23F" transform="rotate(12 422 262)"/>
+  <text x="180" y="90" font-family="Arial, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#fff">a² + b² = c²</text>
+  <text x="470" y="340" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#C6F91F">π  √x  Σ</text>
+</svg>

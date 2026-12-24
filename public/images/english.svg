@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Open book with speech bubbles">
+  <rect width="640" height="360" fill="#2A1A6B"/>
+  <circle cx="560" cy="40" r="120" fill="#3D27A0"/>
+  <circle cx="60" cy="330" r="90" fill="#3D27A0"/>
+  <!-- speech bubbles -->
+  <path d="M90 50h180a24 24 0 0 1 24 24v60a24 24 0 0 1-24 24H160l-42 34 8-34H90a24 24 0 0 1-24-24V74a24 24 0 0 1 24-24z" fill="#C6F91F"/>
+  <text x="180" y="125" font-family="Arial, sans-serif" font-size="58" font-weight="bold" text-anchor="middle" fill="#160C3D">Hello!</text>
+  <path d="M400 70h150a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24h-20l8 30-40-30h-98a24 24 0 0 1-24-24V94a24 24 0 0 1 24-24z" fill="#FF7A8A"/>
+  <text x="475" y="134" font-family="Arial, sans-serif" font-size="52" font-weight="bold" text-anchor="middle" fill="#160C3D">Aa</text>
+  <!-- open book -->
+  <path d="M150 232q90-30 170 12 80-42 170-12v88q-90-26-170 14-80-40-170-14z" fill="#fff"/>
+  <path d="M320 244v90" stroke="#8B6CFF" stroke-width="6"/>
+  <g stroke="#B9A9FF" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M178 250q55-12 112 8M178 272q55-12 112 8M178 294q55-12 112 8"/>
+    <path d="M350 258q57-20 112-8M350 280q57-20 112-8M350 302q57-20 112-8"/>
+  </g>
+</svg>
